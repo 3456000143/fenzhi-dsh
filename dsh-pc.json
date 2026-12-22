@@ -1,0 +1,47 @@
+{
+  "version": "2.1.6",
+  "size": 74606740,
+  "sha256": "dde0226da933d12c5c4fbf04c3344cb93aaede2710ce7342be1b83e03e7c0aa8",
+  "parts": [
+    {
+      "name": "FENZHIDSH电脑a.txt",
+      "size": 9500000,
+      "sha256": "ca937528b0a62ba8f9197123d2b384ca8fc31f5a71dd3a368f0a825cdc95e8f2"
+    },
+    {
+      "name": "FENZHIDSH电脑b.txt",
+      "size": 9500000,
+      "sha256": "431a80921b50fcf52415a8c82207bcce3c0ab0daea9f75ca640405f7d01e2841"
+    },
+    {
+      "name": "FENZHIDSH电脑c.txt",
+      "size": 9500000,
+      "sha256": "7fbd6db8e04b21af5455691415413a893847b840bce94cf47b32b1391143a2db"
+    },
+    {
+      "name": "FENZHIDSH电脑d.txt",
+      "size": 9500000,
+      "sha256": "27c0d05ac5029bc29c76877c2aa564bdc21ac6b35f344056cdeab43b59792b95"
+    },
+    {
+      "name": "FENZHIDSH电脑e.txt",
+      "size": 9500000,
+      "sha256": "808a0f80bac24d57fe4cc999fe69bcd0058028f8b58f410df2026b1733431f73"
+    },
+    {
+      "name": "FENZHIDSH电脑f.txt",
+      "size": 9500000,
+      "sha256": "69a0c36fe96ed6e4e0ff9f1f147415236d5364d910cd01cd5d20a856aad58f15"
+    },
+    {
+      "name": "FENZHIDSH电脑g.txt",
+      "size": 9500000,
+      "sha256": "7a6c04593d964d2d3772f215fc50acf8b1d3ff8c868a27fd13b9b806ced3e779"
+    },
+    {
+      "name": "FENZHIDSH电脑h.txt",
+      "size": 8106740,
+      "sha256": "b5303e0882333c362711848d8b735fedfbc1b34e5dc3cfb3a001d28ff2dca394"
+    }
+  ]
+}
