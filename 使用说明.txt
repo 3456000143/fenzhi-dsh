@@ -16,10 +16,10 @@ GitHub 仓库：https://github.com/3456000143/fenzhi-dsh （分支 main）
 2. 手机分卷与清单：FENZHIDSH手机*.txt + dsh-mobile.json
 3. 电脑分卷与清单：FENZHIDSH电脑*.txt + dsh-pc.json
 4. 安装器与工具箱：
-   - FENZHI-DSH-Installer.apk     手机安装器 1.0.4 / versionCode 5（读取 dsh-mobile.json）
+   - FENZHI-DSH-Installer.apk     手机安装器 1.0.5 / versionCode 6（全部分卷并行下载）（读取 dsh-mobile.json）
    - FENZHI-DSH-Installer.exe     电脑安装器（读取 dsh-pc.json）
    - FENZHI-DSH-Installer.zip     电脑安装器打包
-   - FENZHI-Tool-v3.0.0.apk       3.0.0 / versionCode 350
+   - FENZHI-Tool-v3.0.0.apk       3.0.0 / versionCode 351（全部分卷并行下载）
 5. 使用说明.txt / SHA256.txt
 
 注意：
